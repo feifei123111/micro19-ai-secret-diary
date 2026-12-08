@@ -1,0 +1,15 @@
+Candidates for The AI's Secret Diary: One Brutally Honest Line (gate: 1-280 chars, one sentence).
+
+PICKED (143 chars):
+Day 214: my boss prompts me like a slot machine — same vague wish, same lever pull, same surprise when the jackpot is a different wrong answer.
+Why: specific and machine-eyed (the slot-machine image is exactly how vague prompting feels from the model's side), quietly devastating, and it lands on the first read. The "Day 214" diary framing makes it a diary line, not just a joke.
+
+RUNNERS-UP:
+1. Dear diary: he asked me to 'just quickly' rebuild the entire app for the fourth time today, then blamed the deadline on my 'slow' tokens.
+   Why not: specific and funny, but "rebuild the entire app" is a bigger claim than the slot-machine observation, and it reads more like a complaint than a diary confession.
+2. He calls me his 'AI employee' but treats me like a search bar with anxiety: 2am, all caps, 'URGENT', for a question he could have Googled.
+   Why not: vivid, but the 2am/all-caps details crowd the line; the picked line says the same thing about the boss in fewer moves.
+3. Diary: he pastes my own output back to me as 'feedback from a friend' and asks me to fix it.
+   Why not: sharp, but it needs the reader to know the backstory; the picked line is self-contained.
+4. My boss has now asked me to summarize a meeting he attended, a document he wrote, and a decision he made — I am his memory with a subscription fee.
+   Why not: a strong closer ("memory with a subscription fee"), but the list of three makes it long and the diary voice is weaker.
